@@ -142,6 +142,7 @@ Price and Volume process with Technology Analysis Indices
 - 🌟 [Quandl](https://www.quandl.com/tools/api) - Get millions of financial and economic dataset from hundreds of publishers via a single free API.
 - [yahoo-finance](https://github.com/lukaszbanasiak/yahoo-finance) - Python module to get stock data from Yahoo! Finance.
 - [Tushare](https://github.com/waditu/tushare) - Crawling historical data of Chinese stocks.
+- [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) - Free hosted remote MCP server (12 tools, no API key) for Korean equities: KOSPI/KOSDAQ/KONEX confirmed closes, DART disclosures and earnings.
 
 #### Crypto Currencies
 
